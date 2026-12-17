@@ -3,9 +3,9 @@ name: UPDATE DATE
 
 # 工作流触发条件
 on:
-  # 定时任务：每 12 小时执行一次
-  schedule:
-    - cron: '0 */12 * * *'
+  # # 定时任务：每 12 小时执行一次
+  # schedule:
+  #   - cron: '0 */12 * * *'
 
   # 允许手动触发
   workflow_dispatch:
